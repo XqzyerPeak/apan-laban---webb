@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Min sida</title>
+    <link rel="stylesheet" href="style.css">
+<link rel="icon" href="bilder.jpg">
+</head>
+<body>
+<button id="button1">
+Jag gillar kebab
+</button>
+<button id="button2">
+Jag gillar Gyros
+</button>
+<list>
+    <ul>
+
+    </ul>
+</list>
+    <header>
+        <h1>Rubrik 2</h1>
+	<img src="bilder.jpg" alt="">
+        <nav>
+            <ul>
+                <li><a href="index.html">Start</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="about.html">Bilder</a></li>
+                <li><a href="mall.html">Mallen</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="sidebar">
+
+    </div>
+
+    <div class="main">
+        
+    </div>
+    <main>
+        <p id="text1">Text 1</p>
+        <p id="text2">Text 2</p>
+    </main>
+
+    <footer>
+    </footer>
+</body>
+<script>
+    let button1 = document.getElementById("button1")
+    let button2 = document.getElementById("button2")
+
+
+    button1.addEventListener("click", function () {
+        button1.innerText = "Jag gillar kycklingkebab"
+        button1.style.backgroundColor = "Blue"
+    })
+
+    button2.addEventListener("mouseenter", function () {
+        button2.innerText = "Jag gillar kycklinggyros"
+    })
+    
+    button2.addEventListener("mouseleave", function (){
+        button2.innerText = "Jag gillar Gyros"
+    })
+    </script>
+    </html>
+</html>
